@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tentang MBG – Makan Bergizi Gratis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --green: #1a7a4a;
+      --green-light: #2ea86a;
+      --green-pale: #e8f5ee;
+      --gold: #d4a017;
+      --cream: #fdf8f0;
+      --dark: #12211a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--cream); color: var(--dark); }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    nav { position: sticky; top: 0; z-index: 100; background: var(--dark); }
+    .hero-grain::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      background-size: 200px 200px;
+      pointer-events: none;
+    }
+    .card-hover { transition: transform .3s, box-shadow .3s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(26,122,74,.15); }
+    .badge { display: inline-block; background: var(--gold); color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.55rem; top: .3rem;
+      width: 12px; height: 12px;
+      background: var(--green-light);
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px var(--green-pale);
+    }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+    .fade-up { animation: fadeUp .7s ease both; }
+    .delay-1 { animation-delay: .1s; }
+    .delay-2 { animation-delay: .2s; }
+    .delay-3 { animation-delay: .3s; }
+    .nav-link { padding: .5rem 1.25rem; border-radius: .5rem; font-size: .875rem; font-weight: 600; color: white; transition: all .2s; text-decoration: none; }
+    .nav-link:hover { color: #86efac; }
+    .nav-link.active { background: var(--green-light); color: white; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="flex items-center justify-between px-6 py-4 shadow-lg">
+  <div class="flex items-center gap-3">
+    <div class="w-9 h-9 rounded-full flex items-center justify-center" style="background:var(--green-light)">
+      <span class="text-white font-black text-sm">MBG</span>
+    </div>
+    <span class="text-white font-bold text-lg tracking-wide hidden sm:block">Makan Bergizi Gratis</span>
+  </div>
+  <div class="flex gap-1 sm:gap-2">
+    <a href="mbg-tentang.html" class="nav-link active">Tentang MBG</a>
+    <a href="mbg-penerima.html" class="nav-link">Penerima MBG</a>
+    <a href="mbg-gizi.html" class="nav-link">Kandungan Gizi</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative overflow-hidden hero-grain" style="background: linear-gradient(135deg, #0e4a2a 0%, #1a7a4a 60%, #2ea86a 100%); min-height: 92vh;">
+  <div class="absolute inset-0 opacity-10" style="background: radial-gradient(ellipse at 80% 20%, #d4a017 0%, transparent 60%);"></div>
+  <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full opacity-10" style="background:var(--gold)"></div>
+  <div class="absolute -left-10 bottom-10 w-56 h-56 rounded-full opacity-10" style="background:var(--green-light)"></div>
+
+  <div class="relative z-10 max-w-5xl mx-auto px-6 py-24 flex flex-col items-start justify-center" style="min-height:92vh">
+    <span class="badge mb-5 fade-up">Program Nasional 2025</span>
+    <h1 class="text-5xl sm:text-7xl font-black text-white leading-tight mb-6 fade-up delay-1">
+      Makan<br/><span style="color:var(--gold)">Bergizi</span><br/>Gratis
+    </h1>
+    <p class="text-green-100 text-lg sm:text-xl max-w-lg leading-relaxed mb-10 fade-up delay-2">
+      Memastikan setiap anak Indonesia mendapatkan asupan gizi berkualitas demi generasi penerus bangsa yang sehat, cerdas, dan berdaya saing tinggi.
+    </p>
+    <div class="flex flex-wrap gap-4 fade-up delay-3">
+      <a href="mbg-penerima.html" class="px-7 py-3 rounded-xl font-bold text-sm transition-all hover:scale-105 inline-block" style="background:var(--gold); color:white;">Lihat Penerima →</a>
+      <a href="mbg-gizi.html" class="px-7 py-3 rounded-xl font-bold text-sm border-2 border-white text-white hover:bg-white hover:text-green-900 transition-all inline-block">Cek Kandungan Gizi</a>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 right-0">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdf8f0"/></svg>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="py-12 px-6" style="background:var(--cream)">
+  <div class="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-6">
+    <div class="text-center card-hover bg-white rounded-2xl p-6 shadow-sm border border-green-100">
+      <div class="text-4xl font-black mb-1" style="color:var(--green); font-family:'Playfair Display',serif;">82,9 Jt</div>
+      <div class="text-sm text-gray-500 font-medium">Penerima Manfaat</div>
+    </div>
+    <div class="text-center card-hover bg-white rounded-2xl p-6 shadow-sm border border-green-100">
+      <div class="text-4xl font-black mb-1" style="color:var(--green); font-family:'Playfair Display',serif;">Rp 10rb</div>
+      <div class="text-sm text-gray-500 font-medium">Per Porsi / Hari</div>
+    </div>
+    <div class="text-center card-hover bg-white rounded-2xl p-6 shadow-sm border border-green-100">
+      <div class="text-4xl font-black mb-1" style="color:var(--green); font-family:'Playfair Display',serif;">514</div>
+      <div class="text-sm text-gray-500 font-medium">Kabupaten / Kota</div>
+    </div>
+    <div class="text-center card-hover bg-white rounded-2xl p-6 shadow-sm border border-green-100">
+      <div class="text-4xl font-black mb-1" style="color:var(--green); font-family:'Playfair Display',serif;">2025</div>
+      <div class="text-sm text-gray-500 font-medium">Tahun Dimulai</div>
+    </div>
+  </div>
+</section>
+
+<!-- APA ITU MBG -->
+<section class="py-16 px-6" style="background:var(--green-pale)">
+  <div class="max-w-5xl mx-auto">
+    <div class="grid sm:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="badge mb-4">Latar Belakang</span>
+        <h2 class="text-3xl sm:text-4xl font-black mb-5" style="color:var(--dark)">Apa itu Program MBG?</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Program <strong>Makan Bergizi Gratis (MBG)</strong> adalah program unggulan pemerintahan Presiden Prabowo Subianto yang resmi diluncurkan pada <strong>2 Januari 2025</strong>. Program ini bertujuan menyediakan makanan bergizi secara gratis kepada pelajar dan ibu hamil/menyusui di seluruh Indonesia.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Inisiatif ini menjadi salah satu upaya nyata pemerintah dalam memerangi <em>stunting</em> dan malnutrisi, sekaligus meningkatkan kualitas sumber daya manusia Indonesia sejak dini.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Program MBG dikelola oleh <strong>Badan Gizi Nasional (BGN)</strong> dan melibatkan ribuan Satuan Pelayanan Pemenuhan Gizi (SPPG) di seluruh nusantara.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="rounded-2xl p-5 text-white card-hover" style="background:var(--green)">
+          <div class="text-3xl mb-3">🍱</div>
+          <div class="font-bold text-sm mb-1">Makanan Bergizi</div>
+          <div class="text-xs opacity-80">Setiap porsi memenuhi standar gizi harian yang ditetapkan ahli gizi nasional</div>
+        </div>
+        <div class="rounded-2xl p-5 card-hover" style="background:var(--gold); color:white;">
+          <div class="text-3xl mb-3">🏫</div>
+          <div class="font-bold text-sm mb-1">Untuk Pelajar</div>
+          <div class="text-xs opacity-80">Dari PAUD hingga SMA/SMK, termasuk pondok pesantren</div>
+        </div>
+        <div class="rounded-2xl p-5 card-hover bg-white border border-green-200">
+          <div class="text-3xl mb-3">🤰</div>
+          <div class="font-bold text-sm mb-1" style="color:var(--green)">Ibu Hamil & Menyusui</div>
+          <div class="text-xs text-gray-500">Mendukung kesehatan ibu dan bayi sejak dalam kandungan</div>
+        </div>
+        <div class="rounded-2xl p-5 card-hover bg-white border border-green-200">
+          <div class="text-3xl mb-3">👶</div>
+          <div class="font-bold text-sm mb-1" style="color:var(--green)">Balita</div>
+          <div class="text-xs text-gray-500">Mendukung tumbuh kembang anak 0–5 tahun secara optimal</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="py-16 px-6" style="background:var(--cream)">
+  <div class="max-w-3xl mx-auto">
+    <span class="badge mb-4">Perjalanan Program</span>
+    <h2 class="text-3xl sm:text-4xl font-black mb-10" style="color:var(--dark)">Sejarah & Milestone MBG</h2>
+    <div class="relative pl-7 border-l-2 space-y-10" style="border-color:var(--green-light)">
+      <div class="relative timeline-item">
+        <div class="font-bold mb-1" style="color:var(--green)">2024 – Visi Kampanye</div>
+        <p class="text-gray-600 text-sm leading-relaxed">Program MBG dicetuskan sebagai salah satu program unggulan dalam visi misi Prabowo–Gibran pada Pilpres 2024, dengan anggaran awal Rp 71 triliun.</p>
+      </div>
+      <div class="relative timeline-item">
+        <div class="font-bold mb-1" style="color:var(--green)">Oktober 2024 – Persiapan</div>
+        <p class="text-gray-600 text-sm leading-relaxed">Badan Gizi Nasional (BGN) dibentuk. Uji coba program dilakukan di beberapa daerah untuk memastikan kesiapan infrastruktur dan distribusi.</p>
+      </div>
+      <div class="relative timeline-item">
+        <div class="font-bold mb-1" style="color:var(--green)">2 Januari 2025 – Peluncuran Resmi</div>
+        <p class="text-gray-600 text-sm leading-relaxed">Program MBG resmi diluncurkan secara serentak di seluruh Indonesia. Sekitar 3 juta penerima manfaat menikmati makanan bergizi di hari pertama.</p>
+      </div>
+      <div class="relative timeline-item">
+        <div class="font-bold mb-1" style="color:var(--green)">2025 – Perluasan Bertahap</div>
+        <p class="text-gray-600 text-sm leading-relaxed">Target penerima terus diperluas. Pemerintah berencana menjangkau 82,9 juta penerima pada akhir 2025 melalui ribuan SPPG di 514 kabupaten/kota.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TUJUAN -->
+<section class="py-16 px-6" style="background:var(--dark)">
+  <div class="max-w-5xl mx-auto text-center">
+    <span class="badge mb-5">Tujuan Program</span>
+    <h2 class="text-3xl sm:text-4xl font-black text-white mb-12">Mengapa MBG Penting?</h2>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="rounded-2xl p-7 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1)">
+        <div class="text-4xl mb-4">📉</div>
+        <h3 class="text-white font-bold text-lg mb-3">Turunkan Stunting</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Indonesia masih menghadapi angka stunting ~21%. MBG menjadi intervensi langsung untuk memenuhi kebutuhan gizi anak sejak dini.</p>
+      </div>
+      <div class="rounded-2xl p-7 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1)">
+        <div class="text-4xl mb-4">🧠</div>
+        <h3 class="text-white font-bold text-lg mb-3">Tingkatkan Prestasi</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Nutrisi yang cukup terbukti meningkatkan konsentrasi dan kemampuan belajar, sehingga mengangkat prestasi akademik pelajar Indonesia.</p>
+      </div>
+      <div class="rounded-2xl p-7 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1)">
+        <div class="text-4xl mb-4">💰</div>
+        <h3 class="text-white font-bold text-lg mb-3">Gerakkan Ekonomi Lokal</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Bahan makanan dipasok dari petani dan UMKM lokal, menggerakkan ekonomi daerah dan membuka lapangan kerja baru di tiap kabupaten/kota.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-8 px-6 text-center" style="background:#0a1a10; color:#6b9a7a; font-size:.8rem;">
+  © 2025 Program MBG – Badan Gizi Nasional Republik Indonesia
+</footer>
+</body>
+</html>

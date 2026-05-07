@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kandungan Gizi MBG – Makan Bergizi Gratis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --green: #1a7a4a;
+      --green-light: #2ea86a;
+      --green-pale: #e8f5ee;
+      --gold: #d4a017;
+      --cream: #fdf8f0;
+      --dark: #12211a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--cream); color: var(--dark); }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    nav { position: sticky; top: 0; z-index: 100; background: var(--dark); }
+    .card-hover { transition: transform .3s, box-shadow .3s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(26,122,74,.15); }
+    .badge { display: inline-block; background: var(--gold); color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; }
+    table { border-collapse: collapse; width: 100%; }
+    th { background: var(--green); color: #fff; }
+    tr:nth-child(even) { background: var(--green-pale); }
+    td, th { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid #d2eadb; font-size: .85rem; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+    .fade-up { animation: fadeUp .7s ease both; }
+    .delay-1 { animation-delay: .1s; }
+    .delay-2 { animation-delay: .2s; }
+    .nav-link { padding: .5rem 1.25rem; border-radius: .5rem; font-size: .875rem; font-weight: 600; color: white; transition: all .2s; text-decoration: none; }
+    .nav-link:hover { color: #86efac; }
+    .nav-link.active { background: var(--green-light); color: white; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="flex items-center justify-between px-6 py-4 shadow-lg">
+  <div class="flex items-center gap-3">
+    <div class="w-9 h-9 rounded-full flex items-center justify-center" style="background:var(--green-light)">
+      <span class="text-white font-black text-sm">MBG</span>
+    </div>
+    <span class="text-white font-bold text-lg tracking-wide hidden sm:block">Makan Bergizi Gratis</span>
+  </div>
+  <div class="flex gap-1 sm:gap-2">
+    <a href="mbg-tentang.html" class="nav-link">Tentang MBG</a>
+    <a href="mbg-penerima.html" class="nav-link">Penerima MBG</a>
+    <a href="mbg-gizi.html" class="nav-link active">Kandungan Gizi</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative py-24 px-6 overflow-hidden" style="background:linear-gradient(135deg, #0e4a2a 0%, #2ea86a 100%);">
+  <div class="absolute left-0 bottom-0 w-64 h-64 rounded-full opacity-10" style="background:var(--gold); transform:translate(-30%,30%)"></div>
+  <div class="max-w-5xl mx-auto relative z-10 text-center">
+    <span class="badge mb-5 fade-up">Standar BGN</span>
+    <h1 class="text-4xl sm:text-6xl font-black text-white mb-5 fade-up delay-1">Kandungan<br/><span style="color:var(--gold)">Gizi MBG</span></h1>
+    <p class="text-green-100 text-lg max-w-xl mx-auto fade-up delay-2">Setiap porsi MBG dirancang oleh ahli gizi nasional untuk memenuhi kebutuhan energi dan nutrisi optimal setiap penerima manfaat.</p>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="#fdf8f0"/></svg>
+  </div>
+</section>
+
+<!-- MAKRO NUTRISI -->
+<section class="py-16 px-6" style="background:var(--cream)">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-black mb-3 text-center" style="color:var(--dark)">Komposisi Makro Nutrisi per Porsi</h2>
+    <p class="text-center text-gray-500 mb-10 text-sm">Standar kalori & nutrisi per porsi MBG berdasarkan panduan Badan Gizi Nasional</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      <div class="rounded-2xl p-6 text-center card-hover text-white" style="background:var(--green)">
+        <div class="text-5xl font-black mb-2" style="font-family:'Playfair Display',serif;">400–600</div>
+        <div class="text-green-200 text-xs mb-1 uppercase tracking-widest">Kalori</div>
+        <div class="text-sm font-semibold">kkal / porsi</div>
+        <div class="mt-3 text-xs text-green-200">~30% kebutuhan energi harian anak sekolah</div>
+      </div>
+      <div class="rounded-2xl p-6 text-center card-hover text-white" style="background:#2563eb">
+        <div class="text-5xl font-black mb-2" style="font-family:'Playfair Display',serif;">15–20</div>
+        <div class="text-blue-200 text-xs mb-1 uppercase tracking-widest">Protein</div>
+        <div class="text-sm font-semibold">gram / porsi</div>
+        <div class="mt-3 text-xs text-blue-200">Dari sumber hewani & nabati berkualitas</div>
+      </div>
+      <div class="rounded-2xl p-6 text-center card-hover text-white" style="background:var(--gold)">
+        <div class="text-5xl font-black mb-2" style="font-family:'Playfair Display',serif;">60–80</div>
+        <div class="text-yellow-100 text-xs mb-1 uppercase tracking-widest">Karbohidrat</div>
+        <div class="text-sm font-semibold">gram / porsi</div>
+        <div class="mt-3 text-xs text-yellow-100">Sumber energi utama untuk belajar aktif</div>
+      </div>
+      <div class="rounded-2xl p-6 text-center card-hover text-white" style="background:#7c3aed">
+        <div class="text-5xl font-black mb-2" style="font-family:'Playfair Display',serif;">10–15</div>
+        <div class="text-purple-200 text-xs mb-1 uppercase tracking-widest">Lemak</div>
+        <div class="text-sm font-semibold">gram / porsi</div>
+        <div class="mt-3 text-xs text-purple-200">Lemak sehat dari minyak nabati & bahan alami</div>
+      </div>
+    </div>
+
+    <!-- VISUAL BAR -->
+    <div class="bg-white rounded-2xl p-8 shadow-sm border border-green-100">
+      <h3 class="font-black text-lg mb-6" style="color:var(--dark)">Proporsi Komposisi Gizi dalam Satu Porsi</h3>
+      <div class="space-y-5">
+        <div>
+          <div class="flex justify-between text-sm font-medium mb-2"><span style="color:var(--green)">Karbohidrat</span><span class="text-gray-400">55%</span></div>
+          <div class="h-4 rounded-full overflow-hidden bg-gray-100"><div class="h-full rounded-full" style="width:55%; background:var(--gold)"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm font-medium mb-2"><span style="color:var(--green)">Protein</span><span class="text-gray-400">20%</span></div>
+          <div class="h-4 rounded-full overflow-hidden bg-gray-100"><div class="h-full rounded-full" style="width:20%; background:var(--green)"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm font-medium mb-2"><span style="color:var(--green)">Lemak</span><span class="text-gray-400">15%</span></div>
+          <div class="h-4 rounded-full overflow-hidden bg-gray-100"><div class="h-full rounded-full" style="width:15%; background:#7c3aed"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm font-medium mb-2"><span style="color:var(--green)">Serat & Lain-lain</span><span class="text-gray-400">10%</span></div>
+          <div class="h-4 rounded-full overflow-hidden bg-gray-100"><div class="h-full rounded-full" style="width:10%; background:#f59e0b"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TABEL GIZI -->
+<section class="py-16 px-6" style="background:var(--green-pale)">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-black mb-3 text-center" style="color:var(--dark)">Tabel Kebutuhan Gizi Per Kelompok</h2>
+    <p class="text-center text-gray-500 mb-10 text-sm">Standar MBG disesuaikan dengan usia dan kondisi penerima manfaat</p>
+    <div class="rounded-2xl overflow-hidden shadow-md overflow-x-auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Kelompok Penerima</th>
+            <th>Kalori (kkal)</th>
+            <th>Protein (g)</th>
+            <th>Karbohidrat (g)</th>
+            <th>Lemak (g)</th>
+            <th>Zat Besi (mg)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="font-semibold">🧒 PAUD / TK (3–6 thn)</td>
+            <td>350–450</td><td>10–13</td><td>50–65</td><td>8–12</td><td>4–6</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">📚 SD / MI (7–12 thn)</td>
+            <td>400–500</td><td>13–17</td><td>60–75</td><td>10–14</td><td>7–10</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">🎒 SMP / MTs (13–15 thn)</td>
+            <td>500–600</td><td>17–20</td><td>70–85</td><td>13–17</td><td>11–15</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">🎓 SMA / SMK (16–18 thn)</td>
+            <td>550–650</td><td>18–22</td><td>75–90</td><td>14–18</td><td>12–18</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">🕌 Santri Pesantren</td>
+            <td>550–650</td><td>18–22</td><td>75–90</td><td>14–18</td><td>12–18</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">🤰 Ibu Hamil</td>
+            <td>600–700</td><td>25–30</td><td>80–95</td><td>15–20</td><td>27–30</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">🍼 Ibu Menyusui</td>
+            <td>650–750</td><td>28–35</td><td>85–100</td><td>16–22</td><td>9–12</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">👶 Balita (1–5 thn)</td>
+            <td>300–400</td><td>8–12</td><td>45–60</td><td>7–11</td><td>8–10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-xs text-gray-400 mt-3 text-center">* Angka di atas merupakan standar per satu kali makan siang dalam program MBG, mengacu pada AKG (Angka Kecukupan Gizi) Kemenkes RI.</p>
+  </div>
+</section>
+
+<!-- MIKRO NUTRISI -->
+<section class="py-16 px-6" style="background:var(--cream)">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-black mb-3 text-center" style="color:var(--dark)">Vitamin & Mineral Penting dalam Menu MBG</h2>
+    <p class="text-center text-gray-500 mb-10 text-sm">Setiap menu MBG juga harus memenuhi kebutuhan mikronutrien berikut</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">🥕</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Vitamin A</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Mendukung kesehatan mata dan sistem imun. Dipenuhi dari sayuran berwarna oranye/kuning seperti wortel dan labu.</div>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">☀️</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Vitamin D</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Penting untuk kesehatan tulang dan gigi. Didapat dari ikan, telur, dan produk susu yang menjadi komponen menu.</div>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">🍊</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Vitamin C</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Antioksidan yang meningkatkan daya tahan tubuh. Menu MBG selalu menyertakan buah segar atau sayuran hijau.</div>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">🥩</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Zat Besi (Fe)</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Mencegah anemia, sangat penting untuk pelajar perempuan. Dipenuhi dari daging merah, tempe, tahu, atau ikan.</div>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">🥛</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Kalsium (Ca)</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Membangun tulang dan gigi kuat. Menu MBG menyertakan susu UHT atau sumber kalsium alternatif seperti ikan teri.</div>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white border border-green-100 p-5 card-hover flex gap-4 items-start">
+        <div class="text-3xl">🐟</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Zinc (Zn)</div>
+          <div class="text-gray-500 text-xs leading-relaxed">Mendukung tumbuh kembang dan penyembuhan. Terkandung dalam daging, unggas, kacang-kacangan, dan biji-bijian.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU CONTOH -->
+<section class="py-16 px-6" style="background:var(--dark)">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-black mb-3 text-center text-white">Contoh Menu MBG Harian</h2>
+    <p class="text-center text-gray-400 mb-10 text-sm">Menu berputar (rotating menu) tiap minggu untuk memastikan variasi gizi</p>
+    <div class="grid sm:grid-cols-3 gap-5">
+      <div class="rounded-2xl p-6 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(46,168,106,.3)">
+        <div class="text-green-400 font-bold text-xs uppercase tracking-widest mb-3">Senin / Rabu</div>
+        <div class="text-4xl mb-3">🍛</div>
+        <h3 class="text-white font-bold mb-2">Nasi + Ayam Goreng</h3>
+        <ul class="text-gray-400 text-xs space-y-1 leading-relaxed">
+          <li>• Nasi putih / merah (150g)</li>
+          <li>• Ayam goreng / bakar (80g)</li>
+          <li>• Tumis bayam + wortel</li>
+          <li>• Tempe orek</li>
+          <li>• Buah segar (pepaya / pisang)</li>
+          <li>• Susu UHT 200ml</li>
+        </ul>
+        <div class="mt-4 text-xs font-bold" style="color:var(--green-light)">~530 kkal • Protein 19g</div>
+      </div>
+      <div class="rounded-2xl p-6 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(212,160,23,.3)">
+        <div class="text-yellow-400 font-bold text-xs uppercase tracking-widest mb-3">Selasa / Kamis</div>
+        <div class="text-4xl mb-3">🐟</div>
+        <h3 class="text-white font-bold mb-2">Nasi + Ikan Laut</h3>
+        <ul class="text-gray-400 text-xs space-y-1 leading-relaxed">
+          <li>• Nasi merah (140g)</li>
+          <li>• Ikan tongkol / lele (90g)</li>
+          <li>• Sayur asem / lodeh</li>
+          <li>• Tahu goreng</li>
+          <li>• Buah segar (jeruk / jambu)</li>
+          <li>• Air mineral</li>
+        </ul>
+        <div class="mt-4 text-xs font-bold" style="color:var(--gold)">~490 kkal • Protein 21g</div>
+      </div>
+      <div class="rounded-2xl p-6 card-hover" style="background:rgba(255,255,255,.06); border:1px solid rgba(99,102,241,.3)">
+        <div class="text-indigo-400 font-bold text-xs uppercase tracking-widest mb-3">Jumat</div>
+        <div class="text-4xl mb-3">🥚</div>
+        <h3 class="text-white font-bold mb-2">Nasi + Telur + Sayuran</h3>
+        <ul class="text-gray-400 text-xs space-y-1 leading-relaxed">
+          <li>• Nasi putih (150g)</li>
+          <li>• Telur dadar / ceplok (2 butir)</li>
+          <li>• Capcay sayuran segar</li>
+          <li>• Perkedel kentang</li>
+          <li>• Buah segar (semangka / melon)</li>
+          <li>• Susu UHT 200ml</li>
+        </ul>
+        <div class="mt-4 text-xs font-bold" style="color:#a78bfa">~510 kkal • Protein 18g</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STANDAR KEAMANAN -->
+<section class="py-16 px-6" style="background:var(--green-pale)">
+  <div class="max-w-4xl mx-auto text-center">
+    <span class="badge mb-5">Keamanan Pangan</span>
+    <h2 class="text-3xl font-black mb-10" style="color:var(--dark)">Standar Keamanan & Kualitas MBG</h2>
+    <div class="grid sm:grid-cols-2 gap-5 text-left">
+      <div class="bg-white rounded-2xl p-6 card-hover shadow-sm border border-green-100 flex gap-4">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl" style="background:var(--green-pale)">🏷️</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Sertifikasi Halal</div>
+          <div class="text-gray-500 text-sm">Seluruh menu MBG telah mendapat sertifikasi halal dari BPJPH, memastikan kehalalan makanan bagi seluruh penerima.</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover shadow-sm border border-green-100 flex gap-4">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl" style="background:var(--green-pale)">🔬</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Uji Lab Rutin</div>
+          <div class="text-gray-500 text-sm">Bahan baku dan produk jadi melewati uji laboratorium berkala oleh BPOM untuk memastikan bebas kontaminan berbahaya.</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover shadow-sm border border-green-100 flex gap-4">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl" style="background:var(--green-pale)">🌡️</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Kontrol Suhu Distribusi</div>
+          <div class="text-gray-500 text-sm">Distribusi menggunakan wadah berinsulasi untuk menjaga suhu makanan agar tetap aman dan higienis hingga ke tangan pelajar.</div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover shadow-sm border border-green-100 flex gap-4">
+        <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl" style="background:var(--green-pale)">👩‍⚕️</div>
+        <div>
+          <div class="font-bold mb-1" style="color:var(--dark)">Pengawasan Ahli Gizi</div>
+          <div class="text-gray-500 text-sm">Setiap SPPG memiliki ahli gizi yang memantau kualitas menu dan memastikan standar BGN terpenuhi setiap hari.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-8 px-6 text-center" style="background:#0a1a10; color:#6b9a7a; font-size:.8rem;">
+  © 2025 Program MBG – Badan Gizi Nasional Republik Indonesia
+</footer>
+</body>
+</html>

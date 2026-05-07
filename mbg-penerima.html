@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Penerima MBG – Makan Bergizi Gratis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --green: #1a7a4a;
+      --green-light: #2ea86a;
+      --green-pale: #e8f5ee;
+      --gold: #d4a017;
+      --cream: #fdf8f0;
+      --dark: #12211a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--cream); color: var(--dark); }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    nav { position: sticky; top: 0; z-index: 100; background: var(--dark); }
+    .card-hover { transition: transform .3s, box-shadow .3s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(26,122,74,.15); }
+    .badge { display: inline-block; background: var(--gold); color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+    .fade-up { animation: fadeUp .7s ease both; }
+    .delay-1 { animation-delay: .1s; }
+    .delay-2 { animation-delay: .2s; }
+    .nav-link { padding: .5rem 1.25rem; border-radius: .5rem; font-size: .875rem; font-weight: 600; color: white; transition: all .2s; text-decoration: none; }
+    .nav-link:hover { color: #86efac; }
+    .nav-link.active { background: var(--green-light); color: white; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="flex items-center justify-between px-6 py-4 shadow-lg">
+  <div class="flex items-center gap-3">
+    <div class="w-9 h-9 rounded-full flex items-center justify-center" style="background:var(--green-light)">
+      <span class="text-white font-black text-sm">MBG</span>
+    </div>
+    <span class="text-white font-bold text-lg tracking-wide hidden sm:block">Makan Bergizi Gratis</span>
+  </div>
+  <div class="flex gap-1 sm:gap-2">
+    <a href="mbg-tentang.html" class="nav-link">Tentang MBG</a>
+    <a href="mbg-penerima.html" class="nav-link active">Penerima MBG</a>
+    <a href="mbg-gizi.html" class="nav-link">Kandungan Gizi</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative py-24 px-6 overflow-hidden" style="background: linear-gradient(135deg, #0e4a2a 0%, #1a7a4a 100%);">
+  <div class="absolute right-0 top-0 w-72 h-72 rounded-full opacity-10" style="background:var(--gold); transform:translate(30%,-30%)"></div>
+  <div class="max-w-5xl mx-auto relative z-10 text-center">
+    <span class="badge mb-5 fade-up">Sasaran Program</span>
+    <h1 class="text-4xl sm:text-6xl font-black text-white mb-5 fade-up delay-1">Sekolah Penerima<br/><span style="color:var(--gold)">Program MBG</span></h1>
+    <p class="text-green-100 text-lg max-w-xl mx-auto fade-up delay-2">Program MBG menjangkau seluruh jenjang pendidikan — dari PAUD hingga SMK — termasuk madrasah, pesantren, dan sekolah luar biasa di seluruh Indonesia.</p>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="#fdf8f0"/></svg>
+  </div>
+</section>
+
+<!-- JENJANG CARDS -->
+<section class="py-16 px-6" style="background:var(--cream)">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-black mb-10 text-center" style="color:var(--dark)">Jenjang Pendidikan Penerima MBG</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:var(--gold)"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">🧒</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">PAUD / TK</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Anak usia 3–6 tahun di seluruh Pendidikan Anak Usia Dini negeri maupun swasta mendapatkan snack dan makan siang bergizi.</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> ± 9 Juta Anak
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:var(--green)"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">📚</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">SD / MI</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Siswa Sekolah Dasar dan Madrasah Ibtidaiyah kelas 1–6 menjadi penerima utama dengan prioritas wilayah 3T (Terdepan, Terluar, Tertinggal).</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> ± 29 Juta Siswa
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:#3b82f6"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">🎒</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">SMP / MTs</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Remaja usia 12–15 tahun di SMP dan Madrasah Tsanawiyah mendapat asupan protein dan karbohidrat yang mendukung masa pertumbuhan aktif.</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> ± 13 Juta Siswa
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:#f59e0b"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">🎓</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">SMA / MA / SMK</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Pelajar tingkat atas di sekolah umum, madrasah aliyah, dan sekolah kejuruan juga berhak mendapatkan makanan bergizi setiap hari sekolah.</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> ± 11 Juta Siswa
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:#8b5cf6"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">🕌</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">Pondok Pesantren</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Santri di pondok pesantren yang terdaftar mendapatkan makanan bergizi disesuaikan dengan kebutuhan dan jadwal kegiatan pesantren.</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> ± 4 Juta Santri
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-green-100 card-hover bg-white">
+        <div class="h-3" style="background:#ec4899"></div>
+        <div class="p-6">
+          <div class="text-4xl mb-3">♿</div>
+          <h3 class="font-black text-xl mb-2" style="color:var(--dark)">SLB</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Sekolah Luar Biasa dan pendidikan inklusi juga termasuk dalam cakupan program, memastikan anak berkebutuhan khusus tidak tertinggal.</p>
+          <div class="flex items-center gap-2 text-sm font-semibold" style="color:var(--green)">
+            <span>🏫</span> Semua SLB Nasional
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PETA SEBARAN -->
+<section class="py-16 px-6" style="background:var(--green-pale)">
+  <div class="max-w-5xl mx-auto">
+    <div class="grid sm:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="badge mb-4">Sebaran Nasional</span>
+        <h2 class="text-3xl font-black mb-5" style="color:var(--dark)">Jangkauan di Seluruh Indonesia</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">Program MBG dirancang menjangkau seluruh wilayah Indonesia, termasuk daerah yang selama ini sulit dijangkau program pemerintah sebelumnya.</p>
+        <div class="space-y-4">
+          <div class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">🇮🇩</span>
+            <div>
+              <div class="font-bold text-sm" style="color:var(--dark)">34 Provinsi</div>
+              <div class="text-xs text-gray-400">Seluruh provinsi di Indonesia</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">🏙️</span>
+            <div>
+              <div class="font-bold text-sm" style="color:var(--dark)">514 Kabupaten / Kota</div>
+              <div class="text-xs text-gray-400">Termasuk daerah 3T dan kepulauan terpencil</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">🏗️</span>
+            <div>
+              <div class="font-bold text-sm" style="color:var(--dark)">Ribuan SPPG</div>
+              <div class="text-xs text-gray-400">Satuan Pelayanan Pemenuhan Gizi di tiap kecamatan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg" style="background:var(--dark); min-height:320px; display:flex; flex-direction:column; justify-content:center; padding:2rem;">
+        <div class="text-center mb-6">
+          <div class="text-white font-bold mb-2">Penerima Manfaat Non-Pelajar</div>
+          <div class="text-green-400 text-xs">Program MBG juga menyasar:</div>
+        </div>
+        <div class="space-y-3">
+          <div class="flex items-center justify-between rounded-xl px-4 py-3" style="background:rgba(255,255,255,.07)">
+            <div class="text-white text-sm">🤰 Ibu Hamil</div>
+            <div class="text-green-300 font-bold text-sm">✅ Termasuk</div>
+          </div>
+          <div class="flex items-center justify-between rounded-xl px-4 py-3" style="background:rgba(255,255,255,.07)">
+            <div class="text-white text-sm">🍼 Ibu Menyusui</div>
+            <div class="text-green-300 font-bold text-sm">✅ Termasuk</div>
+          </div>
+          <div class="flex items-center justify-between rounded-xl px-4 py-3" style="background:rgba(255,255,255,.07)">
+            <div class="text-white text-sm">👶 Balita (0–5 thn)</div>
+            <div class="text-green-300 font-bold text-sm">✅ Termasuk</div>
+          </div>
+          <div class="flex items-center justify-between rounded-xl px-4 py-3" style="background:rgba(255,255,255,.07)">
+            <div class="text-white text-sm">👴 Lansia Kurang Mampu</div>
+            <div class="text-yellow-300 font-bold text-sm">⏳ Bertahap</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEKANISME -->
+<section class="py-16 px-6" style="background:var(--cream)">
+  <div class="max-w-4xl mx-auto text-center">
+    <span class="badge mb-5">Mekanisme Distribusi</span>
+    <h2 class="text-3xl font-black mb-10" style="color:var(--dark)">Bagaimana MBG Sampai ke Tangan Pelajar?</h2>
+    <div class="grid sm:grid-cols-4 gap-4">
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl font-black text-white" style="background:var(--green)">1</div>
+        <div class="font-bold text-sm mb-2">Pemasok Lokal</div>
+        <p class="text-gray-500 text-xs">Petani & UMKM lokal memasok bahan baku segar ke SPPG</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl font-black text-white" style="background:var(--green-light)">2</div>
+        <div class="font-bold text-sm mb-2">SPPG Memasak</div>
+        <p class="text-gray-500 text-xs">Satuan Pelayanan memasak & mengemas sesuai standar gizi BGN</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl font-black text-white" style="background:var(--gold)">3</div>
+        <div class="font-bold text-sm mb-2">Distribusi ke Sekolah</div>
+        <p class="text-gray-500 text-xs">Makanan dikemas & diantarkan tepat waktu ke setiap sekolah penerima</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl font-black" style="background:var(--green-pale); color:var(--green)">4</div>
+        <div class="font-bold text-sm mb-2">Disajikan ke Siswa</div>
+        <p class="text-gray-500 text-xs">Guru & petugas membagikan makanan kepada seluruh siswa penerima</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-8 px-6 text-center" style="background:#0a1a10; color:#6b9a7a; font-size:.8rem;">
+  © 2025 Program MBG – Badan Gizi Nasional Republik Indonesia
+</footer>
+</body>
+</html>
